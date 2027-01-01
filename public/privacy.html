@@ -7,7 +7,7 @@
   <meta name="description" content="What Napture Sync sends to sync.napture.xyz, what the server stores, how long it keeps it and what it can never read.">
   <meta name="author" content="Nebuff, Asumi Hoshino">
   <meta name="theme-color" content="#0d0f12">
-  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
@@ -44,13 +44,14 @@
       </div>
 
       <article class="markdown-body">
-        <p><strong>Last Updated:</strong> December 24, 2026</p>
+        <p><strong>Last Updated:</strong> January 1, 2027</p>
 
-        <p>This policy covers Napture Sync and the sync server at sync.napture.xyz. It is separate from the <a href="https://napture.xyz/legal.html">Napture browser Privacy Policy</a>.</p>
+        <h2>What this policy covers</h2>
+        <p>This policy covers Napture Sync and the sync server at sync.napture.xyz. The Napture browser and napture.xyz have a separate <a href="https://napture.xyz/legal.html">Privacy Policy</a>. The Napture Extension Shop has its own <a href="https://shop.napture.xyz/privacy">Privacy Policy</a>.</p>
 
         <p>Sync is off until you turn it on. It has no accounts, no email and no passwords. Napture encrypts your data on your computer before it sends anything. The sync server stores encrypted pieces and a small link record. It never gets your key or the plaintext, so it cannot read your bookmarks, history or settings.</p>
 
-        <h2>What the sync server receives</h2>
+        <h2>Data we collect</h2>
         <p>When you link two computers, Napture sends these details to sync.napture.xyz:</p>
         <ul>
           <li><strong>Link record.</strong> A pair ID, one device ID and device name for each computer, the time you created the link, the time it was claimed, the last sync time, the last change number and the list of waiting encrypted pieces.</li>
@@ -73,12 +74,12 @@
           <li>No usage profile. We do not sell data or share it with data brokers.</li>
         </ul>
 
-        <h2>Connection data and Cloudflare</h2>
-        <p>sync.napture.xyz is protected by Cloudflare, which sits between your computer and the sync server. Cloudflare sees standard connection data for every request, such as your IP address, the requested URL, request and response headers, browser details and timestamps. Cloudflare uses that data to route requests, block abusive traffic and protect the domain from distributed denial-of-service (DDoS) attacks. Cloudflare handles that data under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. We do not use Cloudflare to track you or build a profile of you.</p>
-        <p>The sync server does not keep access logs and does not use your IP address to identify or profile you. It logs only server errors and cleanup counts, without request bodies.</p>
-        <p>Unlike the main napture.xyz website, sync.napture.xyz does not show ads and does not load advertising scripts.</p>
+        <h2>Who processes data</h2>
+        <p>Cloudflare protects Napture services from distributed denial-of-service (DDoS) attacks and routes their traffic. Cloudflare sees standard connection data such as your IP address, the requested URL, request and response headers, browser details and timestamps. It uses that data to route requests, block abusive traffic and protect the domain from DDoS attacks. Cloudflare handles that data under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. We do not use Cloudflare to track you or build a profile of your browsing.</p>
+        <p>The sync server does not keep access logs and does not use your IP address to identify or profile you. It keeps short-lived request counters in memory for rate limits. It logs only server errors and cleanup counts, without request bodies.</p>
+        <p>The sync server itself is operated for Napture. We do not send sync data to any other company. Unlike the main napture.xyz website, sync.napture.xyz does not show ads and does not load advertising scripts.</p>
 
-        <h2>How long data is kept</h2>
+        <h2>How long we keep data</h2>
         <ul>
           <li><strong>Unused link codes.</strong> A link that no second computer claims is deleted after 10 minutes.</li>
           <li><strong>Encrypted change pieces.</strong> A piece is deleted as soon as both linked computers confirm they received it.</li>
@@ -86,14 +87,11 @@
           <li><strong>Idle pairs.</strong> A linked pair with no sync for 8 months (240 days) is deleted automatically, together with any waiting pieces.</li>
         </ul>
 
-        <h2>Your choices</h2>
-        <p>You choose whether to turn Sync on. You can stop syncing and delete the server copy at any time with Unlink in Napture Settings under Sync. You can also change the sync server address in Settings to use a server you run yourself. Because there are no accounts, Unlink is the direct way to delete a pair from our server. For other questions about sync data, email us using the contact below.</p>
-
         <h2>Security</h2>
         <p>Data travels over HTTPS and is encrypted on your computer before it leaves. The server stores only encrypted pieces and the link record, so a copy of the server data does not let someone read your synced content. Keep your link code private until the second computer claims it. Anyone who gets the code before it expires can claim the waiting link, and anyone who gets the code and the pair ID after linking may be able to derive the key.</p>
 
-        <h2>Third parties</h2>
-        <p>Cloudflare provides the connection and DDoS protection for sync.napture.xyz and handles data under its own policy linked above. The sync server itself is operated for Napture. We do not send sync data to any other company. The main napture.xyz website, its ads and the Napture browser have their own privacy rules in the <a href="https://napture.xyz/legal.html">Napture browser Privacy Policy</a>.</p>
+        <h2>Your choices</h2>
+        <p>You choose whether to turn Sync on. You can stop syncing and delete the server copy at any time with Unlink in Napture Settings under Sync. You can also change the sync server address in Settings to use a server you run yourself. Because there are no accounts, Unlink is the direct way to delete a pair from our server. For other questions about sync data, email us using the contact below.</p>
 
         <h2>Changes</h2>
         <p>When this policy changes, we update the date at the top. We will not quietly widen what the sync server stores.</p>
@@ -105,6 +103,7 @@
       <div class="downloads-actions">
         <a href="/" class="other-download-btn">&larr; Back to Napture Sync</a>
         <a href="https://napture.xyz/legal.html" class="other-download-btn">Browser Privacy Policy</a>
+        <a href="https://shop.napture.xyz/privacy" class="other-download-btn">Shop Privacy Policy</a>
       </div>
     </div>
   </main>
